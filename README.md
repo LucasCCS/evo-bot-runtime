@@ -7,7 +7,7 @@
 <h1 align="center">Evo Bot Runtime</h1>
 
 <p align="center">
-  Bot pipeline execution, debouncing, and dispatch service for the Evo CRM Community ecosystem.
+  Bot pipeline execution, debouncing, and dispatch service for the InovChat Community ecosystem.
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@
 
 ## About
 
-**Evo Bot Runtime** is the bot orchestration service for the Evo CRM Community ecosystem. Built in Go with the Gin framework, it manages bot pipeline execution, message debouncing, and dispatch coordination across multiple WhatsApp instances and AI agents.
+**Evo Bot Runtime** is the bot orchestration service for the InovChat Community ecosystem. Built in Go with the Gin framework, it manages bot pipeline execution, message debouncing, and dispatch coordination across multiple WhatsApp instances and AI agents.
 
 It integrates with `evo-ai-processor-community` (agent execution), `evo-ai-crm-community` (conversations) and Evolution API / Evolution Go (WhatsApp providers) to deliver real-time conversational flows with sub-second latency.
 
-## Part of the Evo CRM Community
+## Part of the InovChat Community
 
-Evo Bot Runtime is part of the [Evo CRM Community](https://github.com/evolution-foundation/evo-crm-community) ecosystem maintained by Evolution Foundation. To use the full stack, clone the umbrella repository with submodules:
+Evo Bot Runtime is part of the [InovChat Community](https://github.com/evolution-foundation/evo-crm-community) ecosystem maintained by Evolution Foundation. To use the full stack, clone the umbrella repository with submodules:
 
 ```bash
 git clone --recurse-submodules git@github.com:evolution-foundation/evo-crm-community.git
@@ -117,7 +117,7 @@ Evo Bot Runtime (debounce + pipeline)
       ↓
 Evo AI Processor (agent execution)
       ↓
-Evo CRM (conversation persistence)
+InovChat (conversation persistence)
 ```
 
 Key responsibilities:
